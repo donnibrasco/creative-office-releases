@@ -17,7 +17,13 @@ Older versions and release notes are under [Releases](../../releases).
 The apps are not yet signed by a verified publisher, so your system asks you to confirm the first time:
 
 - **Windows:** if SmartScreen appears, click **More info → Run anyway**.
-- **macOS:** open the `.dmg`, drag the app to **Applications**, then right-click it and choose **Open**. You can also allow it in **System Settings → Privacy & Security**.
+- **macOS:** the easiest way is to paste this into **Terminal**. It downloads, installs and opens the app:
+
+  ```bash
+  curl -fsSL https://office.creativeprocess.io/install-mac.sh | bash
+  ```
+
+  If you use the `.dmg` and the app won't open (the Dock icon keeps bouncing, or macOS says it can't verify the app), open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
 - **Android:** allow your browser or file manager to **install unknown apps** when prompted.
 
 ## Updates
